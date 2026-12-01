@@ -25,7 +25,7 @@
     "dist:win": "npm version patch --no-git-tag-version && npm run build && electron-builder --win --x64"
   },
   "dependencies": {
-    "react-window": "^1.8.11",
+    "react-window": "^2.5.4",
     "sql.js": "~1.15.2"
   },
   "devDependencies": {
@@ -35,7 +35,7 @@
     "@types/node": "^20.19.33",
     "@types/react": "18.2.46",
     "@types/react-dom": "18.2.18",
-    "@types/react-window": "^1.8.8",
+    "@types/react-window": "^2.0.0",
     "@vitejs/plugin-react": "4.7",
     "concurrently": "^9.2.5",
     "cross-env": "^10.1.0",
